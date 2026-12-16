@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">DeskDive</string>
+    <string name="accessibility_service_label">DeskDive Local Gesture Bridge</string>
+    <string name="accessibility_service_description">Executes user-approved tap, swipe, and navigation gestures locally only after passing DeskDive Confirm Gate and physical takeover guardrails.</string>
+    <string name="nav_agent">Agent</string>
+    <string name="nav_models">Models</string>
+    <string name="nav_mcp">MCP</string>
+    <string name="nav_safety">Safety</string>
+</resources>

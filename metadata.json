@@ -1,0 +1,6 @@
+{
+  "name": "DeskDive",
+  "description": "Lightweight Android port of DeskDive: multimodal AI screen-use agent with local confirm gate, emergency stop, BYOM profiles, and Accessibility/MCP diagnostics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
