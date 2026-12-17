@@ -73,6 +73,7 @@ jobs:
       - name: Stage APK
         run: |
           version="${{ github.event.release.tag_name || github.ref_name }}"
+          version="${version//\//-}"
           mkdir -p dist
           if [ "${{ steps.signing.outputs.mode }}" = "release" ]; then
             cp app/build/outputs/apk/release/app-release.apk "dist/andive-${version}-release.apk"
